@@ -13,6 +13,7 @@ Estudante de **Sistemas de Informação** na **Universidade Federal de Viçosa (
 |---|---|---|
 | [🔑 API de Login Segura](https://github.com/jaimeazp13-cloud/api-login-segura) | API de cadastro e login com FastAPI e rota protegida por token | Senhas com bcrypt, tokens JWT com validade, limite de tentativas contra força bruta, proteção contra enumeração de usuários e 22 testes automatizados no GitHub Actions |
 | [🔐 Verificador de Senhas](https://github.com/jaimeazp13-cloud/verificador-de-senhas) | Analisa a força de senhas, gera senhas seguras e verifica vazamentos | Cálculo de entropia, geração com o módulo `secrets` e consulta de vazamentos com k-anonimato (a senha nunca sai do computador) |
+| [🛡️ Verificador de Integridade em C](https://github.com/jaimeazp13-cloud/verificador-integridade-c) | Detecta arquivos alterados ou apagados comparando hashes, como as ferramentas Tripwire e AIDE | SHA-256 implementado do zero em C (FIPS 180-4) e validado com os vetores oficiais do NIST, sem estouro de buffer, base validada contra adulteração e testes com AddressSanitizer no GitHub Actions |
 | [🔗 Encurtador de Links Seguro](https://github.com/jaimeazp13-cloud/encurtador-links-seguro) | Encurtador de links com FastAPI e SQLAlchemy *(em desenvolvimento)* | Códigos imprevisíveis gerados com `secrets`, validação de URLs e bloqueio de esquemas perigosos (`javascript:`, `file:`); próximas etapas: bloqueio de links maliciosos e limite de uso |
 
 ## 🛠️ Tecnologias
